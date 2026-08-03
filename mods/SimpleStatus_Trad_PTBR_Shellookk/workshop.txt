@@ -1,0 +1,6 @@
+version=1
+id=3777019688
+title=Simple Status - Tradução PTBR (Shellookk)
+description= tradução personalizada do mod Simple Status para Português Brasileiro. Requer o mod Simple Status.
+tags=Interface;Language/Translation;Multiplayer
+visibility=public

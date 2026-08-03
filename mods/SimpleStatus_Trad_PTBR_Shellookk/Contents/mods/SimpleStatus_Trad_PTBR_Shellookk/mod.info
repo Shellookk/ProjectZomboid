@@ -1,0 +1,10 @@
+﻿name=Simple Status - Tradução PTBR (Shellookk)
+id=SimpleStatus_Trad_PTBR_Shellookk
+description=tradução personalizada do mod Simple Status para Português Brasileiro
+poster=poster.png
+icon=poster.png
+author=Shellookk
+require=simpleStatus
+modversion=1
+versionMin=42.0
+url=
